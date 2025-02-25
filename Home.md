@@ -6,7 +6,7 @@ Welcome to the **AgentForge** Wiki! This is your one-stop resource for all infor
 
 ## What is AgentForge?
 
-AgentForge is a framework for orchestrating multi-agent systems. Built on top of GPT-4, it helps developers rapidly prototype, train, and deploy AI agents that collaborate to accomplish complex tasks. 
+AgentForge is a framework for orchestrating multi-agent systems. Built on top of GPT-4, it helps developers rapidly prototype, train, and deploy AI agents that collaborate to accomplish complex tasks.
 
 **Key Features:**
 - **Rapid Prototyping**: Quickly build multi-agent systems with minimal boilerplate.
